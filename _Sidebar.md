@@ -5,6 +5,14 @@
 * [Interface](https://github.com/danajamilla/blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/danajamilla/blok-tech/wiki/design)
 
+## Herhaling van de week
+* [Week 1](https://github.com/danajamilla/blok-tech/wiki/week1)
+* [Week 2](https://github.com/danajamilla/blok-tech/wiki/week2)
+* [Week 3](https://github.com/danajamilla/blok-tech/wiki/week3)
+* [Week 4](https://github.com/danajamilla/blok-tech/wiki/week4)
+
+
+
 ## Configuration
 * [Version Control](https://github.com/danajamilla/blok-tech/wiki/git)
 * [Text Editor](https://github.com/danajamilla/blok-tech/wiki/editor)
