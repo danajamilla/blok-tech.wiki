@@ -11,7 +11,10 @@
 * [Week 3](https://github.com/danajamilla/blok-tech/wiki/week3)
 * [Week 4](https://github.com/danajamilla/blok-tech/wiki/week4)
 
-
+## Frontend Development
+* [Progressive Enhancement](https://github.com/danajamilla/blok-tech/wiki/enhancement)
+* [Progressive Enhancement](https://github.com/danajamilla/blok-tech/wiki/enhancement)
+* [Scope](https://github.com/danajamilla/blok-tech/wiki/scope)
 
 ## Configuration
 * [Version Control](https://github.com/danajamilla/blok-tech/wiki/git)
