@@ -23,13 +23,6 @@ Vervolgens heb ik aandachtig naar alle ideeën gekeken en vielen er sowieso een 
 ## Het idee
 Het idee van mijn concept is een matching app voor de perfecte 'playdate' voor baasjes met hun huisdier. Ze kunnen een huisdier liken of disliken, op deze manier vind je de perfecte match voor jouw eigen huisdier. Je kunt kijken naar de naam, het ras en het karakter van een huisdier. Wanneer je een match wordt, kun je een chat sturen of het dier aan je favorieten toevoegen. Vervolgens kun je samen een leuke playdate plannen waar je bijvoorbeeld naar het bos gaat en de huisdieren met elkaar kunnen spelen. 
 
-## Job Stories
-1. Wanneer ik iets leuks wil doen met mijn hond, wil ik dit samen met iemand anders doen, zodat ik nieuwe mensen leer kennen en mijn hond andere honden.
-2. Wanneer ik een leuke playdate met mijn hond heb gehad, wil ik in contact blijven met het andere baasje, zodat ik weer een nieuwe playdate kan inplannen.
-3. Wanneer ik  een leuke playdate met mijn hond heb gehad, wil ik dit huisdier aan mijn favorieten toevoegen, zodat ik een overzicht heb van de huisdieren waarmee ik vaker een playdate wil.
-4. Wanneer ik een account aan ga maken, wil ik karaktereigenschappen toevoegen die bij mijn hond passen, zodat we sneller een goede match kunnen vinden.
-5. Wanneer ik een playdate wil plannen via de chat, wil ik zien hoe het weer is, zodat we kunnen bepalen of de playdate buiten of binnen zal plaatsvinden. 
-
 
 
 
