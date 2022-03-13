@@ -19,20 +19,19 @@ De commit messages probeer ik zo duidelijk maar kort mogelijk voor mijzelf mee t
 ![image](https://user-images.githubusercontent.com/94362031/158051440-bd8ba51b-8ccd-44db-8bed-78657c8a668e.png)
 
 ## Gebruikte CLI commands
-$ cd ➡️ veranderen van pad (folder)
-$ pwd ➡️ laat het pad zien waar je je momenteel bevind
-$ ls ➡️ laat zien welke mappen er in de huidige folder staan
-$ ls ls ➡️ in nog meer detail welke mappen er in de huidige folder staan
-$ git clone ➡️ cloned een git repository naar een lokale omgeving
-$ git pull ➡️ haalt de laatst gemaakte versie op
-$ git add . ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
-$ git status ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
-$ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
-$ git push ➡️ je stuurt bestanden naar je onlin repository
+* $ cd ➡️ veranderen van pad (folder)
+* $ pwd ➡️ laat het pad zien waar je je momenteel bevind
+* $ ls ➡️ laat zien welke mappen er in de huidige folder staan
+* $ ls ls ➡️ in nog meer detail welke mappen er in de huidige folder staan
+* $ git clone ➡️ cloned een git repository naar een lokale omgeving
+* $ git pull ➡️ haalt de laatst gemaakte versie op
+* $ git add . ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
+* $ git status ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
+* $ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
+* $ git push ➡️ je stuurt bestanden naar je onlin repository
 
 
-![image](https://user-images.githubusercontent.com/94362031/158051661-012ce36b-31b0-4228-81e9-a98c34ede0f7.png)
-
+![command-line-cheat-sheet-large01](https://user-images.githubusercontent.com/94362031/158052137-e9d06fc6-b7df-43ec-bbfc-75193a7ef596.png)
 
 
 
