@@ -28,7 +28,7 @@ De commit messages probeer ik zo duidelijk maar kort mogelijk voor mijzelf mee t
 * $ git add . ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
 * $ git status ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
 * $ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
-* $ git push = je stuurt bestanden naar je onlin repository
+* $ git push ➡️ je stuurt bestanden naar je onlin repository
 
 
 ![command-line-cheat-sheet-large01](https://user-images.githubusercontent.com/94362031/158052137-e9d06fc6-b7df-43ec-bbfc-75193a7ef596.png)
