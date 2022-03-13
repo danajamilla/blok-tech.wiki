@@ -22,11 +22,11 @@ Dit geeft aan welke aanpak en tools gebruikt moeten worden om code te testen
 ### 6. Dead code
 Code die je niet (meer) gebruikt, kun je het beste verwijderen. Je hebt het toch niet nodig en dit zorgt voor een stuk nettere code moet goed overzicht. Ik zet zelfs bijvoorbeeld soms delen van mijn code uit met /* .. */, dit haal ik op het einde als ik zeker weet dat het weg kan, weg.
 
-BEFORE
+**Before**
 
 <img width="245" alt="image" src="https://user-images.githubusercontent.com/94362031/158055044-13bfea42-e66f-45a5-9245-0c2e3075e143.png">
 
-AFTER
+**After**
 
 <img width="240" alt="image" src="https://user-images.githubusercontent.com/94362031/158055054-b40731fb-31ed-4f28-9ec1-ee594270853c.png">
 
