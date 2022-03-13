@@ -8,8 +8,7 @@ VS Code heeft dus enorm veel extensions, hiermee kun je bijvoorbeeld een leuk th
 ### Colorize 🎨
 Hiermee kan ik gemakkelijk de kleuren zien die ik gebruik in mijn css. Vaak heb je alleen een RGB kleurcode of roots in je css staan waardoor je niet in 1 oogopslag kunt zien welke kleur dit is. Door deze extensie zie ik de daadwerkelijke kleur en kan ik dus gemakkelijk een kleur vinden. 
 
-<img width="485" alt="image" src="https://user-images.githubusercontent.com/94362031/158052804-81f656f4-258e-4959-95b1-c586f3e4bc60.png">
-
+<img width="408" alt="image" src="https://user-images.githubusercontent.com/94362031/158053285-f717f381-224d-4242-b4f7-6f7bc42d148c.png">
 
 ### Live Server 🌐
 Deze extensie is super fijn om gelijk te kunnen checken wat je code doet. Als je bijvoorbeeld in je code een kleur aanpast van rood naar groen, zie je dit met de live server gelijk in de browser veranderen. 
