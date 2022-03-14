@@ -7,6 +7,9 @@ Waarom moeilijk doen, als het ook makkelijk kan? Met een Template Engine is onei
 ## EJS ✨
 EJS is een van de vele soorten Template Engines waarmee je HTML pagina's kunt genereren met simpele JavaScript.
 
+## Wat zijn de voordelen?
+
+
 
 ## Bronnen
 * https://en.wikipedia.org/wiki/Template_processor
