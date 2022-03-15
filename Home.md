@@ -1,6 +1,5 @@
-<img width="900" height="auto" alt="header" src="https://user-images.githubusercontent.com/94362031/158347629-ea4e0977-f018-427e-a842-69d5892fc1e1.png">
+<img width="900" height="auto" alt="header" src="https://user-images.githubusercontent.com/94362031/158351288-b72d8542-449e-4f1a-aa18-6c4880a307eb.png">
 
-wiki header.pdf
 
 Welcome to my (woof)wiki! 📖🐾🤍
 
