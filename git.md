@@ -2,7 +2,7 @@
 
 Version Control is een systeem die verantwoordelijk is voor het beheren van wijzigingen van bijvoorbeeld software en documenten. Elke versie krijgt vaak een nummer, bijvoorbeeld revisie1, revisie2, etc. Al deze versies kun je vergelijken, herstellen en soms samenvoegen, het zorgt voor een goede structuur. Zo kun je bijvoorbeeld terug naar een oudere versie om je document of software te herstellen, wellicht als je per ongeluk iets verwijderd hebt. Ook kun je je code vergelijken en zien wanneer wat is aangepast.
 
-## Git workflow
+## Git workflow 💭
 Voor Version Control gebruik ik natuurlijk Github! Maar hoe werkt het allemaal?
 
 ### Commits
@@ -18,7 +18,7 @@ De commit messages probeer ik zo duidelijk maar kort mogelijk voor mijzelf mee t
 
 ![image](https://user-images.githubusercontent.com/94362031/158051440-bd8ba51b-8ccd-44db-8bed-78657c8a668e.png)
 
-## Gebruikte CLI commands
+## Gebruikte CLI commands ❗
 ### File explorer
 
 * $ cd (change directory) ➡️ veranderen van pad (folder)
@@ -44,7 +44,7 @@ De commit messages probeer ik zo duidelijk maar kort mogelijk voor mijzelf mee t
 
 
 
-## Bronnen
+## Bronnen 💧
 * https://en.wikipedia.org/wiki/Version_control
 * https://www.hpc.iastate.edu/guides/introduction-to-hpc-clusters/list-of-cli-commands
 * https://www.git-tower.com/blog/command-line-cheat-sheet/
