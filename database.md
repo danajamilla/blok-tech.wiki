@@ -1,1 +1,2 @@
-# Database
+# Database 📊
+Gezien ik ziek was heb ik veel lessen gemist. Ik heb er voor gekozen om mij eerst op project tech te focussen, daarom heb ik back-end nog even weggelaten. Hierdoor heb ik nog geen database aangemaakt, ik zal het proces hier later toevoegen als ik de database heb gecreëerd. 
