@@ -33,7 +33,7 @@ Er zijn meerdere soorten linters, alle linters hebben zo hen eigen voor- en nade
 Op basis van mijn onderzoek zou mijn voorkeur uitgaan naar ESLint. 
 
 
-## Bronnen 🔍
+## Bronnen 🌐
 * https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
 * https://stackshare.io/eslint
 * https://www.slant.co/versus/8626/8628/~jslint_vs_eslint
