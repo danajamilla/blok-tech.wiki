@@ -1,1 +1,2 @@
-# Feedback
+# Feedback 🗣️
+Gezien ik ziek was heb ik veel lessen gemist. Hierdoor heb ik eigenlijk pas de laatste week in een korte tijd kunnen doen, om deze reden heb ik dan ook geen feedback ontvangen. Ik heb veel aan medestudenten gevraagd of ik goed op weg ben o.i.d. om zo alsnog op de juiste manier tot mijn eindproduct te komen.
