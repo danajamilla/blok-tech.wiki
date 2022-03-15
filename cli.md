@@ -30,5 +30,5 @@ https://www.educative.io/blog/bash-shell-command-cheat-sheet
 * $ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
 * $ git push ➡️ je stuurt bestanden naar je onlin repository
 
-## Bronnen
+## Bronnen 🔍
 * https://www.comms-express.com/infozone/article/command-line-interface/#:~:text=Abbreviated%20as%20CLI%2C%20a%20Command,visual%20prompt%20from%20the%20computer.
