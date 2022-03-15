@@ -28,6 +28,6 @@ In deze pagina's heb ik een klein stukje code geplakt die er voor zorgt dat de h
 
 Al met al scheelde het gebruik van ejs mij veel tijd op het continu typen van de header en footer in elke pagina. Erg handig dus!
 
-## Bronnen
+## Bronnen 💧
 * https://en.wikipedia.org/wiki/Template_processor
 * https://ejs.co/
