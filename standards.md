@@ -38,5 +38,5 @@ Code die je niet (meer) gebruikt, kun je het beste verwijderen. Je hebt het toch
 * De complexiteit van de code is minder
 
 
-## Bronnen 🔍
+## Bronnen 💧
 * https://medium.com/@psengayire/the-importance-of-coding-standards-and-conventions-in-the-software-development-team-how-they-can-5d252556a05
