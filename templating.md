@@ -26,7 +26,7 @@ Nadat ik deze twee standaard bestanden heb gemaakt, ben ik begonnen met mijn pag
 In deze pagina's heb ik een klein stukje code geplakt die er voor zorgt dat de header.ejs en footer.ejs gekoppeld worden. 
 `    <%- include('partials/header.ejs') %>`
 
-
+Al met al scheelde het gebruik van ejs mij veel tijd op het continu typen van de header en footer in elke pagina. Erg handig dus!
 
 ## Bronnen
 * https://en.wikipedia.org/wiki/Template_processor
