@@ -1,4 +1,4 @@
-<img src=“https://user-images.githubusercontent.com/94362031/158347629-ea4e0977-f018-427e-a842-69d5892fc1e1.png” width=“900” height=“auto”>
+<img src=“https://user-images.githubusercontent.com/94362031/158347629-ea4e0977-f018-427e-a842-69d5892fc1e1.png” width=“900” height=“auto”/>
 
 Welcome to my (woof)wiki! 📖🐾🤍
 
