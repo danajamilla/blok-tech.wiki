@@ -21,6 +21,6 @@ Met deze extensie kun je gemakkelijk het verschil zien tussen verschillende geop
 
 <img width="762" alt="image" src="https://user-images.githubusercontent.com/94362031/158053148-8915a84a-66ca-4b48-8702-3f3ad8edd375.png">
 
-## Bronnen
+## Bronnen 🌐
 * https://www.tabnine.com/blog/top-vscode-extensions/?utm_term=&utm_source=google.com&utm_medium=cpc&utm_campaign=14293437790&utm_content=&gclid=Cj0KCQiAybaRBhDtARIsAIEG3klJKLOSyIRC--Omsr6yYCJALtkBbYrPldxWHvLok6rkMkhLPpCvHLQaAlnwEALw_wcB
 * https://www.peacockcode.dev/guide/#quick-usage
