@@ -21,7 +21,7 @@ Je wordt een match als je van dezelfde kleur houdt. Je kunt bijvoorbeeld foto's 
 Vervolgens heb ik aandachtig naar alle ideeën gekeken en vielen er sowieso een paar onderwerpen af. Ik vond sieraden, lievelingskleur en gamenight niet leuk genoeg om mee verder te werken. Hobby's vond ik ook leuk, maar dit trok me toch minder dan de dieren. Ik werd hier het meest enthousiast van, ik ben gek op dieren dus ik vind het een leuk onderwerp om mee aan de slag te gaan. 
 
 ## Het idee 🧠
-Het idee van mijn concept is een matching app voor de perfecte 'playdate' voor baasjes met hun huisdier. Ze kunnen een huisdier liken of disliken, op deze manier vind je de perfecte match voor jouw eigen huisdier. Je kunt kijken naar de naam, het ras en het karakter van een huisdier. Wanneer je een match wordt, kun je een chat sturen of het dier aan je favorieten toevoegen. Vervolgens kun je samen een leuke playdate plannen waar je bijvoorbeeld naar het bos gaat en de huisdieren met elkaar kunnen spelen. 
+Het idee van mijn concept is een matching app voor de perfecte 'playdate' voor baasjes met hun huisdier. Ze kunnen een huisdier liken of disliken, op deze manier vind je de perfecte match voor jouw eigen huisdier. Je kunt kijken naar de naam, het ras en het karakter van een huisdier. Wanneer je een match wordt, kun je een chat sturen. Vervolgens kun je samen een leuke playdate plannen waar je bijvoorbeeld naar het bos gaat en de huisdieren met elkaar kunnen spelen. Dit hangt natuurlijk af van het weer, dus dit kan je via een live-weergave in de app bekijken.
 
 
 
