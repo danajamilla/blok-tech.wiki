@@ -10,9 +10,8 @@ Helaas is het na vele pogingen niet gelukt om de weather API werkend te krijgen.
 ## Drag and Drop API 🍭
 Vervolgens ben ik gaan kijken of ik gebruik kon maken van een drag and drop API. Hiermee kan ik de verschillende honden profielen naar links of recht drag and droppen om zo naar het volgende profiel te gaan. Ik heb een stuk code hiervoor in mijn HTML en JS verwerkt. Helaas ook deze API zonder resultaat. Het stukje code heb ik in mijn eigen code laten staan, zodat je wel kunt zien dat ik hier mee geëxperimenteerd heb.
 
- 
-<img width="475" alt="image" src="https://user-images.githubusercontent.com/94362031/159029891-cfe57f9e-8960-4ede-b207-e18a7bb9fc3a.png">
 <img width="401" alt="image" src="https://user-images.githubusercontent.com/94362031/159029934-43170488-f5bf-4aba-b4b9-13af95e52fc3.png">
+<img width="475" alt="image" src="https://user-images.githubusercontent.com/94362031/159029891-cfe57f9e-8960-4ede-b207-e18a7bb9fc3a.png">
 
 
 ## Bronnen 💧
