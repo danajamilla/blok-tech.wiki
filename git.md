@@ -11,33 +11,33 @@ Ik commit voornamelijk als ik een bestand heb aangemaakt of aangepast in Github.
 De commit messages probeer ik zo duidelijk maar kort mogelijk voor mijzelf mee te geven, bijvoorbeeld github update, mappenstructuur, etc. Ik houd hierbij ook rekening met het feit dat anderen de commit messages ook begrijpen, zonder dat ze mijn project gevolgd hebben.
 
 ### Hoe commit je?
-1. cd (hiermee ga je naar de juiste map toe)
-2. git add . 
-3. git commit -m "message naam, bijvoorbeeld: github update"
-4. git push
+1. `cd` (hiermee ga je naar de juiste map toe)
+2. `git add . `
+3. `git commit -m "message naam, bijvoorbeeld: github update"`
+4. `git push`
 
 ![image](https://user-images.githubusercontent.com/94362031/158051440-bd8ba51b-8ccd-44db-8bed-78657c8a668e.png)
 
 ## Gebruikte CLI commands ❗
 ### File explorer
 
-* $ cd (change directory) ➡️ veranderen van pad (folder)
-* $ cd .. ➡️ teruggaan naar de vorige folder
-* $ pwd ➡️ laat het pad zien waar je je momenteel bevind
-* $ ls (list) ➡️ laat zien welke mappen er in de huidige folder staan
-* $ ls ls ➡️ in nog meer detail welke mappen er in de huidige folder staan
-* $ touch ➡️ maak een file aan
-* $ mkdir (make directory) ➡️ maak een folder aan
-* $ rm (remove) ➡️ verwijder iets
-* $ rm -d ➡️ verwijder directory
+* `$ cd` (change directory) ➡️ veranderen van pad (folder)
+* `$ cd ..` ➡️ teruggaan naar de vorige folder
+* `$ pwd` ➡️ laat het pad zien waar je je momenteel bevind
+* `$ ls` (list) ➡️ laat zien welke mappen er in de huidige folder staan
+* `$ ls ls` ➡️ in nog meer detail welke mappen er in de huidige folder staan
+* `$ touch` ➡️ maak een file aan
+* `$ mkdir` (make directory) ➡️ maak een folder aan
+* `$ rm` (remove) ➡️ verwijder iets
+* `$ rm -d` ➡️ verwijder directory
 
 ### GIT
-* $ git clone ➡️ cloned een git repository naar een lokale omgeving
-* $ git pull ➡️ haalt de laatst gemaakte versie op
-* $ git add . ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
-* $ git status ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
-* $ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
-* $ git push ➡️ je stuurt bestanden naar je onlin repository
+* `$ git clone` ➡️ cloned een git repository naar een lokale omgeving
+* `$ git pull` ➡️ haalt de laatst gemaakte versie op
+* `$ git add .` ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
+* `$ git status` ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
+* `$ git commit -m ""` ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
+* `$ git push` ➡️ je stuurt bestanden naar je onlin repository
 
 
 ![command-line-cheat-sheet-large01](https://user-images.githubusercontent.com/94362031/158052137-e9d06fc6-b7df-43ec-bbfc-75193a7ef596.png)
