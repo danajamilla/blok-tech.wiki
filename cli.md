@@ -9,26 +9,27 @@ Wanneer ik een geheugensteuntje nodig heb wat welke command ook al weer betekend
 https://www.educative.io/blog/bash-shell-command-cheat-sheet
 
 ## Commands 💬
+Hierbij nogmaals mijn commands.
 
 ### File explorer
 
-* $ cd (change directory) ➡️ veranderen van pad (folder)
-* $ cd .. ➡️ teruggaan naar de vorige folder
-* $ pwd ➡️ laat het pad zien waar je je momenteel bevind
-* $ ls (list) ➡️ laat zien welke mappen er in de huidige folder staan
-* $ ls ls ➡️ in nog meer detail welke mappen er in de huidige folder staan
-* $ touch ➡️ maak een file aan
-* $ mkdir (make directory) ➡️ maak een folder aan
-* $ rm (remove) ➡️ verwijder iets
-* $ rm -d ➡️ verwijder directory
+* `$ cd` (change directory) ➡️ veranderen van pad (folder)
+* `$ cd ..` ➡️ teruggaan naar de vorige folder
+* `$ pwd` ➡️ laat het pad zien waar je je momenteel bevind
+* `$ ls` (list) ➡️ laat zien welke mappen er in de huidige folder staan
+* `$ ls ls` ➡️ in nog meer detail welke mappen er in de huidige folder staan
+* `$ touch` ➡️ maak een file aan
+* `$ mkdir` (make directory) ➡️ maak een folder aan
+* `$ rm` (remove) ➡️ verwijder iets
+* `$ rm -d` ➡️ verwijder directory
 
 ### GIT
-* $ git clone ➡️ cloned een git repository naar een lokale omgeving
-* $ git pull ➡️ haalt de laatst gemaakte versie op
-* $ git add . ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
-* $ git status ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
-* $ git commit -m "" ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
-* $ git push ➡️ je stuurt bestanden naar je onlin repository
+* `$ git clone` ➡️ cloned een git repository naar een lokale omgeving
+* `$ git pull` ➡️ haalt de laatst gemaakte versie op
+* `$ git add .` ➡️ vertelt Git dat je updates voor een bepaald bestand in de volgende commit wilt opnemen
+* `$ git status` ➡️ meer informatie over bestanden, welke zijn verwijderd/toegevoegd/gewijzigd
+* `$ git commit -m ""` ➡️ je commit bestanden met commentaar (zo kun je terug zien wat je hebt gedaan)
+* `$ git push` ➡️ je stuurt bestanden naar je onlin repository
 
 ## Bronnen 🔍
 * https://www.comms-express.com/infozone/article/command-line-interface/#:~:text=Abbreviated%20as%20CLI%2C%20a%20Command,visual%20prompt%20from%20the%20computer.
